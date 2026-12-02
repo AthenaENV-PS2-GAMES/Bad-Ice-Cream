@@ -1,0 +1,7 @@
+Bad Ice Cream 1 is an original game by Nitrome. The supplied SWF and its extracted graphics, music and sound effects remain the property of their original authors. No license for those assets is granted by this port. This is a non-commercial fan reconstruction for PlayStation 2.
+
+AthenaENV is copyright Daniel Santos and contributors, distributed under its MIT license; see LICENSE.Athena.txt. The bundled athena.elf is built from the local AthenaENV checkout with the BadIcePath C extension. Source and binary identities, build flags and the reference ELF used during development are recorded in analysis/runtime-build.json. Release manifests identify the shipped binary.
+
+All interface text is drawn with the original game's own bitmap fonts (BadIcecreamWhite, BadIcecreamRed, BadIcecreamYellow); no TrueType font is bundled.
+
+The original SWF has SHA-256 3c2ccd125c8faf5feda18775da2ac5e804fd39383d96ef354d3471ec48de6ea4. Decompiled reference material is used as analysis evidence and is not included in the playable release archive or disc image.
